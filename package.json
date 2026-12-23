@@ -1,0 +1,23 @@
+{
+  "name": "deploy-limits",
+  "version": "0.1.0",
+  "description": "Check a build folder against the file limits of Cloudflare, Netlify and GitHub Pages before you deploy.",
+  "keywords": ["cloudflare", "cloudflare-pages", "netlify", "github-pages", "deploy", "wasm", "ci", "cli"],
+  "license": "MIT",
+  "author": "MOHAMMADHMEAD (https://github.com/MOHAMMADHMEAD)",
+  "homepage": "https://github.com/MOHAMMADHMEAD/deploy-limits#readme",
+  "bugs": "https://github.com/MOHAMMADHMEAD/deploy-limits/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/MOHAMMADHMEAD/deploy-limits.git" },
+  "type": "module",
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "types": "./src/index.d.ts",
+  "bin": { "deploy-limits": "src/cli.js" },
+  "files": ["src"],
+  "sideEffects": false,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc --noEmit --strict --module nodenext --target es2022 --lib es2022,dom,dom.iterable test/types.ts"
+  },
+  "devDependencies": { "typescript": "^5.9.0" }
+}
